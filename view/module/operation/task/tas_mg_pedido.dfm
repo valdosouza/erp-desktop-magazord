@@ -634,10 +634,6 @@ inherited TasMgPedido: TTasMgPedido
       object tbs_delivery: TTabSheet
         Caption = 'Dados de Entrega'
         ImageIndex = 1
-        ExplicitLeft = 0
-        ExplicitTop = 0
-        ExplicitWidth = 0
-        ExplicitHeight = 0
         object Pnl_delivery: TPanel
           Left = 0
           Top = 0
@@ -904,10 +900,6 @@ inherited TasMgPedido: TTasMgPedido
       object TabSheet2: TTabSheet
         Caption = 'Observa'#231#245'es'
         ImageIndex = 2
-        ExplicitLeft = 0
-        ExplicitTop = 0
-        ExplicitWidth = 0
-        ExplicitHeight = 0
         object E_Note: TMemo
           Left = 0
           Top = 0

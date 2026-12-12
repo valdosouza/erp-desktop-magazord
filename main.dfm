@@ -3,7 +3,6 @@ inherited FrMain: TFrMain
   ClientHeight = 692
   ClientWidth = 1341
   WindowState = wsMaximized
-  ExplicitLeft = -222
   ExplicitWidth = 1347
   ExplicitHeight = 741
   PixelsPerInch = 96
